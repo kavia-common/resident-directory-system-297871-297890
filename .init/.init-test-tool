@@ -1,0 +1,4 @@
+{
+    "command": "pytest",
+    "working_directory": "/home/kavia/workspace/code-generation/resident-directory-system-297871-297890/resident_directory_backend"
+}
